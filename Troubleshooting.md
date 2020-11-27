@@ -1,4 +1,4 @@
-> As of 27 Nov. , the supervisor filed issues on the followings: 
+> As of 27 Nov. , Wilhelm's supervisor filed issues on the followings: 
 1. The language assistant is not working 12 hours a week.
 2. The language assistant is not providing relevant materials to the courses.
 
