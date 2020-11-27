@@ -17,7 +17,7 @@ From October to November, Wilhelm received a total of **8** requests for in-clas
 2. No fixed schedule (Notices were given a couple days before language assistants whether they should come in).
 3. Vague requests on materials for presentation. 
 
-### Materials
+### Materials / Lesson plans
 There were incidents of miscommunication during presentations, which included but not limited to biases that naturally assumed the teaching assistant would understand the true intentions of topics proposed by the teachers. Here are some incidents:
 
 - Under [4.0 Education system](https://www.notion.so/wilhelmli/4-0-Education-System-8b254f24625146c59018b3e7e60fc1d5), the topic of Tiger Mother was a popular demand, which reflects teachers’ causal perception of Asian parents. However, from Wilhelm’s point of view, he actually has little to no personal experience on that matter as everyone family varies from one another.
@@ -29,7 +29,7 @@ There were incidents of miscommunication during presentations, which included bu
 
 After a brief discussion with the teacher, the materials were claimed to be “**irrelevant**” to students’ situations. Instead topics on Taxation, Pay were brought up to be more suitable materials. However, Wilhelm’s stand is that he personally rarely had experience with conventional occupations. Therefore, Wilhelm naturally assumed that Aims and Ambitions was aimed to a topic to explore economic challenges and new methods of production based on his entrepreneurial knowledge.
 
-### Receptions
+### Receptions / Outcomes
 Quarterly feedback on Wilhelm's presentations. All lesson plans can be found [here].(https://www.notion.so/wilhelmli/3832061a7fb94fe1acbbd35e9b9b7791?v=9ced13c6b7ea48e5994ff74aaecb0157)
 
 **Pros**
