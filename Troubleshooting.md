@@ -12,9 +12,9 @@ As of 28 Nov. , the issue of [Untis](https://webuntis.com/) login has yet to be 
 
 ### Schedule
 From October to November, Wilhelm received a total of **8** requests for in-class instructions, out of the 10-week period. Based Wilhelm's conversation with other language assistants at other locations, common problems are:
-1. Vague requests on materials for presentation
-2. Lack of supervision
-2. No fixed schedule. Notices were given a couple days before language assistants whether they should come in  
+
+2. Lack of supervision and guidance on preparations or trainings.
+2. No fixed schedule (Notices were given a couple days before language assistants whether they should come in).
 3. Vague requests on materials for presentation. 
 
 ### Materials
@@ -33,10 +33,10 @@ After a brief discussion with the teacher, the materials were claimed to be “*
 Quarterly feedback on Wilhelm's presentations. All lesson plans can be found [here].(https://www.notion.so/wilhelmli/3832061a7fb94fe1acbbd35e9b9b7791?v=9ced13c6b7ea48e5994ff74aaecb0157)
 
 **Pros**
-1. Kahoot works well
-2. Pace needs to slow down in order to keep students interested
+1. Kahoot! works well for interactive classroom. More experimentations will be needed.
+2. A modern and new perspective is being brought into the classroom that aims to eliminate common misconceptions.
 
 **Cons**
-1. Complicated concept
-2. Misleading structure
-3. Materials(1.0 Motivation) may not be relevant. 
+1. Complicated concept. Pace needs to slow down in order to keep students interested.
+2. Misleading structure.
+3. Materials(1.0 Motivation) may not be relevant.
