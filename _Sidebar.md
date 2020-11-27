@@ -1,5 +1,5 @@
 # About edu.halt.dev
-A static educational CMS platform under halt.dev. Currently hosted via willi.uk/Office.html
+A static educational CMS platform under halt.dev. Currently hosted via [willi.uk/Office.html](https://willi.uk/Office.html)
 
 ## Directory
 [Changelog](https://github.com/wilhelmli/edu.halt.dev/wiki/Changelog)
