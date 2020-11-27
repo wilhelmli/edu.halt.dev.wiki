@@ -5,7 +5,10 @@
 ***
 
 # Overview
-All notable conflicts and incidents to this project will be documented in this file. Changelog can be found [here](http://edu.halt.dev/). 
+All notable conflicts and incidents to this project will be documented in this file. Changelog can be found [here](http://edu.halt.dev/).
+
+### Facilities
+As of 28 Nov. , the issue of [Untis](https://webuntis.com/) login has yet to be resolved. While computer access remains usable, there is no Wifi access and no reliable internet access in the school. Therefore Wilhelm utilized a SIM Card Data Modem for necessary in-class interactions, such as Kahoot!. However, there has been a case of cyber racism by an anonymous student for name calling Wilhelm as "Ching-Chong".
 
 ### Schedule
 From October to November, Wilhelm received a total of **8** requests for in-class instructions, out of the 10-week period. Based Wilhelm's conversation with other language assistants at other locations, common problems are:
