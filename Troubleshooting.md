@@ -30,6 +30,7 @@ There were incidents of miscommunication during presentations, which included bu
 After a brief discussion with the teacher, the materials were claimed to be “**irrelevant**” to students’ situations. Instead topics on Taxation, Pay were brought up to be more suitable materials. However, Wilhelm’s stand is that he personally rarely had experience with conventional occupations. Therefore, Wilhelm naturally assumed that Aims and Ambitions was aimed to a topic to explore economic challenges and new methods of production based on his entrepreneurial knowledge.
 
 ### Receptions
+Quarterly feedback on Wilhelm's presentations. All lesson plans can be found [here].(https://www.notion.so/wilhelmli/3832061a7fb94fe1acbbd35e9b9b7791?v=9ced13c6b7ea48e5994ff74aaecb0157)
 
 **Pros**
 1. Kahoot works well
