@@ -13,7 +13,7 @@ As of 28 Nov. , the issue of [Untis](https://webuntis.com/) login has yet to be 
 ### Schedule
 From October to November, Wilhelm received a total of **8** requests for in-class instructions, out of the 10-week period. Based Wilhelm's conversation with other language assistants at other locations, common problems are:
 
-2. Lack of supervision and guidance on preparations or trainings.
+1. Lack of supervision and guidance on preparations or trainings. No instructional orientation.
 2. No fixed schedule (Notices were given a couple days before language assistants whether they should come in).
 3. Vague requests on materials for presentation. 
 
