@@ -1,5 +1,5 @@
 ## Documentations
-[Changelog](http://edu.halt.dev/)
+[Changelog](https://github.com/wilhelmli/edu.halt.dev/wiki/Changelog)
 
 [Troubleshooting](https://github.com/wilhelmli/edu.halt.dev/wiki/Troubleshooting)
 
