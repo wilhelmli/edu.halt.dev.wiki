@@ -4,7 +4,7 @@
 
 ***
 
-# Troubleshooting
+# Overview
 All notable conflicts and incidents to this project will be documented in this file. Changelog can be found [here](http://edu.halt.dev/). 
 
 ### Schedule
