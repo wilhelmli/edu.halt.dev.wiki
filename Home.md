@@ -6,7 +6,7 @@
 [New initiatives](https://github.com/wilhelmli/edu.halt.dev/wiki/New-initiatives)
 
 ## Resources
-Sites and integrations used
+Sites and integrations used for teaching
 
 [Disqus](https://disqus.com/home/forum/willi-uk/) (New feedback portal)
 
