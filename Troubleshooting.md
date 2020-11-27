@@ -8,16 +8,17 @@
 All notable conflicts and incidents to this project will be documented in this file. Changelog can be found [here](http://edu.halt.dev/).
 
 ### Facilities
-As of 28 Nov. , the issue of [Untis](https://webuntis.com/) login has yet to be resolved. While computer access remains usable, there is no Wifi access and no reliable internet access in the school. Therefore Wilhelm utilized a SIM Card Data Modem for necessary in-class interactions, such as Kahoot!. However, there has been a case of cyber racism by an anonymous student for name calling Wilhelm as "Ching-Chong".
+As of 28 Nov. , the issue of [Untis](https://webuntis.com/) login has yet to be resolved. While computer access remains usable, there is no Wifi access and no reliable internet access in the school. Therefore Wilhelm utilized a SIM Card Data Modem for necessary in-class interactions, such as Kahoot!. However, there has been a case of cyber racism by an anonymous student for name calling the teaching assistant as **"Ching-Chong"**.
 
 ### Schedule
 From October to November, Wilhelm received a total of **8** requests for in-class instructions, out of the 10-week period. Based Wilhelm's conversation with other language assistants at other locations, common problems are:
-1. Lack of supervision
-2. Lack of Guidance
-3. Vague requests on materials for presentation
+1. Vague requests on materials for presentation
+2. Lack of supervision
+2. No fixed schedule. Notices were given a couple days before language assistants whether they should come in  
+3. Vague requests on materials for presentation. 
 
 ### Materials
-There were incidents of miscommunication during presentations, which included but not limited to biases that naturally assumed Wilhelm world understand the true intentions of topics proposed by the teachers. Here are some incidents:
+There were incidents of miscommunication during presentations, which included but not limited to biases that naturally assumed the teaching assistant would understand the true intentions of topics proposed by the teachers. Here are some incidents:
 
 - Under [4.0 Education system](https://www.notion.so/wilhelmli/4-0-Education-System-8b254f24625146c59018b3e7e60fc1d5), the topic of Tiger Mother was a popular demand, which reflects teachers’ causal perception of Asian parents. However, from Wilhelm’s point of view, he actually has little to no personal experience on that matter as everyone family varies from one another.
 
