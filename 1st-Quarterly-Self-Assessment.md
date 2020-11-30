@@ -11,8 +11,6 @@ Addressing issues on the following fields:
 ### [Presentation](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Presentation-Issues)
 ### [Next steps & Resources](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Next-steps-&-Resources)
 
-Original doc on Notion can be found [here](https://www.notion.so/wilhelmli/Quarterly-Self-Assessment-d0521a576c8446dca3d71d719e239340).
-
 # Popular FAQs
 
 ### Why is the language assistant not at school?
@@ -43,3 +41,6 @@ It is quite challenging for Wilhelm to present in front of groups of students. P
 ### What do you do when you are free?
 
 Wilhelm tends to stay at home, because it has **better** internet for research in order to improve his presentation. The maintenance of website and the writings of course materials make up most of Wilhelm's time.
+
+***
+Original doc on Notion can be found [here](https://www.notion.so/wilhelmli/Quarterly-Self-Assessment-d0521a576c8446dca3d71d719e239340).
