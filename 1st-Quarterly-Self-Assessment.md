@@ -4,25 +4,31 @@ Please understand that 2020 is a challenging year for everyone. In the case of W
 
 The challenge of being part of the [**Parachute Generation**](https://www.nytimes.com/2017/02/02/magazine/the-parachute-generation.html) was meant be addressed to bring in new perspective to the classroom.
 
+# Documentations
+Addressing issues on the following fields:
+### [Schedule](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Schedule-Issues)
+### [Contents](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Contents-Issues)
+### [Presentation](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Presentation-Issues)
+### [Next steps & Resources](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Next-steps-&-Resources)
 
 # Popular FAQs
 
 ### Why is the language assistant not at school?
 There is no fixed schedule (Schule Pläne) provided to the language assistant. Although Wilhelm has made attempts to offer in-class assistance during instructions, he was rarely contacted by teachers.
 
-(Learn more in Schedule & Presentation)
+(Learn more in [Schedule](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Schedule-Issues) & [Presentation](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Presentation-Issues))
 
 ### Why isn’t the language assistant working 12 hours a week?
 Common believes are that the presentations have not been meeting the expectations. 
 
 **Practice makes perfect.** Wilhelm has attempted to schedule as many courses as possible (Appointment system, WhatsApp etc. ), however, due to Exams and other uncertainties, the outcome was not as good as planned.
 
-(Learn more in Schedule)
+(Learn more in [Schedule](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Schedule-Issues))
 
 ### Why does the language assistant talk so fast?
 It is quite challenging for Wilhelm to present in front of groups of students. Please understand that speaking in one’s native language may seem fast from a german speaker’s perspective. Especially when Wilhelm performs under pressure, the speech pace may be distorted for psychological reasons.
 
-(Learn more in Contents & Presentation)
+(Learn more in [Contents](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Contents-Issues) & [Presentation](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Presentation-Issues))
 
 ### What are some of the technical difficulties?
 
