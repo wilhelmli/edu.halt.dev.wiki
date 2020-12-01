@@ -32,7 +32,7 @@ Working with limited materials, it can be challenging to design an entire course
  -
 
 ## Termination
-Please understand that 2020 is a challenging year for everyone. In the case of Wilhelm, things can be more severe due to the double pressures of COVID and living in a new country. Currently, there is no further assignment of school available. However, if a healthy workplace relationship is indeed unrepairable, Wilhelm will not object to the decision made by authorities. Wilhelm only wishes that his experience would serve as a reference for the program. A short farewell and feedback sessions will be requested to complete his report upon termination.
+Please understand that 2020 is a challenging year for everyone. In the case of Wilhelm, things can be more severe due to the double pressures of COVID and living in a new country. Currently, there is no further assignment of school available. Concerning his contract, "Kultusbehörde" will be the relevant authority. However, if a healthy workplace relationship is indeed unrepairable, Wilhelm will not object to the decision made by authorities. Wilhelm only wishes that his experience would serve as a reference for the program. A short farewell and feedback sessions with the students will be requested to complete his report upon termination.
 
 The challenge of being part of the Parachute Generation was meant be addressed to bring in new perspective to the classroom.
 # Resources
