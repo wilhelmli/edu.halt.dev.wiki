@@ -9,7 +9,18 @@
 [New initiatives](https://github.com/wilhelmli/edu.halt.dev/wiki/New-initiatives)
 
 ## Resources
-Sites and integrations used for teaching
+
+### Course materials
+
+[Wilhelm's Office](https://www.notion.so/Wilhelm-s-Office-175613570c704f8f93a0d19bba784c3d) 
+
+[Lesson plans](https://www.notion.so/3832061a7fb94fe1acbbd35e9b9b7791) 
+
+### Wilhelm‘s personal wiki page
+
+[Li Haojiang](https://github.com/wilhelmli/wilhelmli.github.io/wiki)
+
+### Sites and integrations used for teaching
 
 [Disqus](https://disqus.com/home/forum/willi-uk/) (New feedback portal)
 
