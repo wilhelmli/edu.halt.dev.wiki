@@ -4,6 +4,12 @@ Please understand that 2020 is a challenging year for everyone. In the case of W
 
 The challenge of being part of the [**Parachute Generation**](https://www.nytimes.com/2017/02/02/magazine/the-parachute-generation.html) was meant be addressed to bring in new perspective to the classroom.
 
+---
+
+Bitte haben Sie Verständnis dafür, dass 2020 für alle ein herausforderndes Jahr ist. Im Fall von Wilhelm können die Dinge aufgrund des doppelten Drucks von COVID und des Lebens in einem neuen Land schwerwiegender sein. Wenn jedoch eine gesunde Beziehung am Arbeitsplatz tatsächlich nicht reparabel ist, wird Wilhelm keine Einwände gegen die Entscheidung der Behörden erheben.
+
+Die Herausforderung, Teil der [Fallschirmgeneration](https://www.nytimes.com/2017/02/02/magazine/the-parachute-generation.html) zu sein, sollte angegangen werden, um dem Klassenzimmer eine neue Perspektive zu geben.
+
 # Documentations
 Addressing issues on the following fields:
 ### [Schedule](https://github.com/wilhelmli/edu.halt.dev/wiki/1st:-Schedule-Issues)
