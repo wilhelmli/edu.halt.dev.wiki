@@ -1,5 +1,18 @@
-## What happens next?
+# What happens next?
 
+## Managing Expectations
+ - Presentation takes practice
+ - Make sure the language assistant has a clear idea of the deliverables
+
+## Learning from lessons
+
+### Contents
+ - Make sure to time the presentation as required
+ - Clarify the contexts and theme of the presentation
+
+### Communication
+ - Frequent check up with supervisor
+ - Quality assurance is crucial to ensure the quality of the presentation. Although WhatsApp messaging was used to communicate ideas, but there is no clear guidance on the presentation other than a named Topic.
 
 ## Recent changes
 > As of 02 Dec. , the language assistant contacted Auslanderbehörde for further guidance. Concerning visa for Germany, the language assistant's visa was likely to be a residence permit only because the language assistance receive a stipend and not a salary, therefore they are exempt of paying taxes and social contributions and **KMK-PAD's reciprocal program** is exempt from **Labor Market Impact Assessment**.
